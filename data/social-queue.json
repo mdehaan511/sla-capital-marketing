@@ -454,7 +454,8 @@
     },
     {
       "date": "2026-12-03",
-      "status": "approved",
+      "status": "posted",
+      "post_note": "LinkedIn: urn:li:share:7534046694167019520. Instagram: 18100673039693811. Facebook failed: session invalidated on both connections, reconnect needed.",
       "theme": "Build-to-rent financing / the build-vs-buy math, $320K all-in vs a $380K finished home, the construction loan then the DSCR refinance, no lease and no seasoning at the handoff, build a rental spec",
       "card": "btr-two-leg-orange.png",
       "variant": "orange",
