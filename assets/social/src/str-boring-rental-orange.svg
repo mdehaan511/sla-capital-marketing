@@ -1,0 +1,19 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+<!-- Variant B: orange background. Rotate variants across posts: plum / orange / light. -->
+<!-- Social quote card: DSCR for short-term rentals, the three pre-contract checks (blog/dscr-loans-for-airbnb). Drafted 2026-12-07 for 2026-12-10.
+     No rates and no seasoning claim baked in. New filename. -->
+<rect width="1080" height="1080" fill="#DA7238"/>
+<rect x="84" y="84" width="10" height="120" fill="#281D28"/>
+<rect x="104" y="84" width="10" height="120" fill="#281D28"/>
+<text x="140" y="150" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="bold" fill="#281D28">SLA <tspan fill="#FFFFFF">Capital</tspan></text>
+<text x="140" y="192" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#4A2A15">Private lending for real estate investors</text>
+<text x="84" y="340" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="bold" letter-spacing="4" fill="#281D28">Short-term rentals</text>
+<text x="84" y="445" font-family="DejaVu Serif, Georgia, serif" font-size="80" font-weight="bold" fill="#FFFFFF">Underwrite it</text>
+<text x="84" y="540" font-family="DejaVu Serif, Georgia, serif" font-size="80" font-weight="bold" fill="#281D28">as a boring</text>
+<text x="84" y="635" font-family="DejaVu Serif, Georgia, serif" font-size="80" font-weight="bold" fill="#FFFFFF">rental first.</text>
+<text x="84" y="730" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="bold" fill="#281D28">The income number that counts</text>
+<text x="84" y="774" font-family="DejaVu Sans, sans-serif" font-size="32" fill="#3D2113">Long-term market rent &#183; no host history needed</text>
+<text x="84" y="838" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="bold" fill="#281D28">Check before you are under contract</text>
+<text x="84" y="882" font-family="DejaVu Sans, sans-serif" font-size="32" fill="#3D2113">Licensing &#183; condotels &#183; the DSCR cushion</text>
+<text x="84" y="1020" font-family="DejaVu Sans, sans-serif" font-size="28" fill="#5C3A22">slacapital.ai &#183; NMLS #2863552</text>
+</svg>
