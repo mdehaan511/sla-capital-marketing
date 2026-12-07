@@ -2,6 +2,26 @@
   "note": "Lead announcements for the Tuesday Brevo digest (netlify/functions/digest-prepare.mjs). An entry runs as the email's lead section, and its subject becomes the email subject, when the send date (the Tuesday, YYYY-MM-DD, UTC) falls between from and until, inclusive. Plain text only: everything is HTML-escaped. Never quote a rate or leverage here unless it matches data/rates.json, and never name an investor or capital partner.",
   "announcements": [
     {
+      "id": "referral-program-2026-12",
+      "from": "2026-12-08",
+      "until": "2026-12-08",
+      "eyebrow": "SLA Referral Program",
+      "headline": "Get paid for the investors you already know",
+      "subject": "Get paid for the investors you already know",
+      "intro": "You probably know people who are buying rentals, flipping houses or already own a few properties. When they need financing, introduce them to us under your own brand. The SLA Referral Program pays you a referral fee when their loan closes.",
+      "points": [
+        { "strong": "Your brand in front.", "text": "Your own page with your logo and photo, a short link and a QR code. Our lending team handles everything behind it." },
+        { "strong": "A revenue share on loans your referrals close.", "text": "Earned on the first loan each investor you refer closes, and paid monthly." },
+        { "strong": "You make the introduction. We do the lending.", "text": "SLA Capital is the lender and discusses all pricing and terms with the investor directly. Nothing to sell, nothing to underwrite." },
+        { "strong": "Your investors get a credit too.", "text": "$500 off closing costs on a loan of $200,000 or more, and $250 from $100,000 (not on transactional funding)." },
+        { "strong": "Ready-made marketing.", "text": "Posts, texts, emails, a one-page flyer and a table tent, all with your logo, plus a portal that tracks every referral and payout." },
+        { "strong": "Free to join.", "text": "There is no cost to join or to stay in." }
+      ],
+      "how": "How it works: apply in about five minutes. Our team reviews each application, and once you're approved your page, link and marketing kit are ready to share.",
+      "button": { "label": "Apply to the referral program", "url": "https://portal.slacapital.ai/referral-apply" },
+      "partners": "SLA Capital pays referral partners a referral fee. Referral partners are not lenders or brokers and never quote rates or terms. Most partners do not need a license; some states set their own rules, so check yours. Business-purpose loans to investors only."
+    },
+    {
       "id": "commercial-launch-2026-11",
       "from": "2026-11-24",
       "until": "2026-11-24",

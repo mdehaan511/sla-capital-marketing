@@ -1,0 +1,37 @@
+#!/usr/bin/env node
+// preview-digest-local.mjs -- render next Tuesday's digest to a local HTML file.
+// No Brevo calls, no email: reads posts.json / rates.json from the repo and the
+// LOCAL data/announcements.json, so a new lead announcement can be checked before
+// it is pushed.
+//
+//   node scripts/preview-digest-local.mjs [out.html] [YYYY-MM-DD send date]
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { buildDigestHtml, activeAnnouncement } from '../netlify/functions/digest-prepare.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8'));
+
+const out = process.argv[2] || path.join(ROOT, 'digest-preview.html');
+const now = new Date();
+let tuesday;
+if (process.argv[3]) tuesday = new Date(process.argv[3] + 'T16:00:00Z');
+else {
+  tuesday = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), 16));
+  while (tuesday.getUTCDay() !== 2 || tuesday <= now) tuesday = new Date(tuesday.getTime() + 86400000);
+}
+const iso = tuesday.toISOString().slice(0, 10);
+
+const postsRaw = read('posts.json');
+const posts = Array.isArray(postsRaw) ? postsRaw : postsRaw.posts;
+const weekAgo = new Date(now.getTime() - 7 * 86400000);
+const newPosts = posts.filter(p => new Date(p.datePublished + 'T00:00:00Z') > weekAgo);
+const featured = posts[0];
+const rates = read('rates.json');
+const announcement = activeAnnouncement(read('announcements.json').announcements, iso);
+
+fs.writeFileSync(out, buildDigestHtml({ newPosts, featured, rates, tuesday, announcement }));
+console.log('send date', iso, '| announcement:', announcement ? announcement.id : 'none',
+  '| subject:', announcement ? (announcement.subject || announcement.headline) : '(default)', '| ->', out);
