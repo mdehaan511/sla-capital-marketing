@@ -482,7 +482,8 @@
     },
     {
       "date": "2026-12-08",
-      "status": "approved",
+      "status": "posted",
+      "post_note": "LinkedIn: urn:li:share:7535857303951003649. Instagram: 17919728325556145. Facebook failed: session invalidated on both connections, reconnect needed.",
       "theme": "Refinancing out of a bridge loan / the 90-60-30 countdown before maturity, no lease and no seasoning on the DSCR exit, the fix list when the numbers are tight",
       "card": "refi-countdown-plum.png",
       "variant": "plum",
