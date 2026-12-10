@@ -496,7 +496,8 @@
     },
     {
       "date": "2026-12-10",
-      "status": "approved",
+      "status": "posted",
+      "post_note": "LinkedIn: urn:li:share:7536837727540051968. Instagram: 17961873237267848. Facebook failed: session invalidated on both connections, reconnect needed.",
       "theme": "DSCR for short-term rentals / underwrite it as a boring rental first, which income number goes in the ratio, the three pre-contract checks: licensing, condotels, the DSCR cushion",
       "card": "str-boring-rental-orange.png",
       "variant": "orange",
