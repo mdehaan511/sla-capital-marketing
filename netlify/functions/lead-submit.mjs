@@ -13,8 +13,8 @@
  * portal (POST portal.slacapital.ai/api/partner-request) before the
  * email goes out, so it is on the Broker Portal desk at once instead of
  * waiting for the portal to read this email out of a mailbox. The email
- * is unchanged and still sent: it is the backstop when the portal cannot
- * be reached. See the "Partner access request" block below.
+ * is the backstop: since 2026-12-10 it is sent only when the portal could
+ * not be reached. See the "Partner access request" block below.
  *
  * Response 200: { ok: true }
  * Response 400: { error: '...' } for validation failures
@@ -151,10 +151,10 @@ export default async (req) => {
   // which the portal read out of a team mailbox every 15 minutes.
   //
   // Runs BEFORE the email, same as the referral sync above, and is
-  // non-fatal: whatever happens here the email still goes out, and the
-  // portal still reads it (the backstop). A request that reaches the
+  // non-fatal: when the portal cannot be reached the email goes out, and
+  // the portal reads it (the backstop). A request that reaches the
   // portal both ways is ONE request there (it pairs the email with this
-  // POST), so sending both is safe.
+  // POST).
   //
   // Only the form's seven fields are sent -- never `message`, never the
   // page's hidden box. The portal creates a request row only: no
@@ -188,6 +188,13 @@ export default async (req) => {
       if (!requestFiled && retry) await new Promise(res => setTimeout(res, 1000));
     }
     if (!requestFiled) console.warn('lead-submit: partner request NOT filed in the portal; the email is the backstop:', { email });
+    // 2026-12-10 (Mike: "We dont need this email and the other email"): a
+    // request the portal took is on the Broker Portal desk and the portal
+    // tells the team itself, so the "New lead" email to apply@ was a
+    // second notice of the same request. It is sent ONLY when the portal
+    // could not be reached -- then it is the one record of the request,
+    // and the portal still reads it out of the mailbox.
+    if (requestFiled) return json(200, { ok: true, portalSynced, requestFiled, emailed: false });
   }
   // Already in the portal (a referral prospect, or a partner request on
   // the desk): a failed notification email is not shown to the visitor
