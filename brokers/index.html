@@ -302,7 +302,14 @@
       var name = ppVal('ppName'), email = ppVal('ppEmail');
       if (!name) { err.textContent = 'Please enter your name.'; err.style.display = 'block'; return; }
       if (!email || email.indexOf('@') < 1) { err.textContent = 'Please enter a valid email address.'; err.style.display = 'block'; return; }
-      if (ppVal('ppHp')) { document.getElementById('ppForm').style.display = 'none'; document.getElementById('ppDone').style.display = 'block'; return; }
+      // The hidden box (a person never sees it; a script fills it). It used to answer "Request received" and send
+      // nothing -- and a browser's autofill can fill a hidden box too, so a real broker was told their request was in
+      // when it was not. Said plainly instead, the same words the portal's own forms use, and nothing is sent.
+      if (ppVal('ppHp')) {
+        err.textContent = 'This did not go through from your browser. Please reload the page and try again, or email apply@slacapital.com and we will take it from there.';
+        err.style.display = 'block';
+        return;
+      }
       var message = [
         'PREFERRED PARTNER ACCESS REQUEST',
         'Company: ' + (ppVal('ppCompany') || '(not given)'),
