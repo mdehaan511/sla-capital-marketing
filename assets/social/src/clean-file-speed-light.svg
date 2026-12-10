@@ -1,0 +1,19 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+<!-- Variant C: light background. Rotate variants across posts: plum / orange / light. -->
+<!-- Social quote card: what actually slows a bridge closing, the borrower-side fixes (blog/how-fast-can-a-hard-money-loan-close). Drafted 2026-12-09 for 2026-12-19.
+     Close time matches rates.json fix-n-flip closeTime "As fast as 72 hours (average 7-10 days)", effectiveDate 2026-12-04. No rates and no seasoning claim baked in. New filename. -->
+<rect width="1080" height="1080" fill="#F5F2EF"/>
+<rect x="84" y="84" width="10" height="120" fill="#DA7238"/>
+<rect x="104" y="84" width="10" height="120" fill="#DA7238"/>
+<text x="140" y="150" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="bold" fill="#281D28">SLA <tspan fill="#DA7238">Capital</tspan></text>
+<text x="140" y="192" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#6b6470">Private lending for real estate investors</text>
+<text x="84" y="340" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="bold" letter-spacing="4" fill="#DA7238">Closing fast</text>
+<text x="84" y="445" font-family="DejaVu Serif, Georgia, serif" font-size="84" font-weight="bold" fill="#281D28">The file moves</text>
+<text x="84" y="545" font-family="DejaVu Serif, Georgia, serif" font-size="84" font-weight="bold" fill="#281D28">at the speed</text>
+<text x="84" y="645" font-family="DejaVu Serif, Georgia, serif" font-size="84" font-weight="bold" fill="#281D28">of your inbox.</text>
+<text x="84" y="735" font-family="DejaVu Sans, sans-serif" font-size="40" fill="#443A44">Open <tspan fill="#DA7238" font-weight="bold">title</tspan> early</text>
+<text x="84" y="793" font-family="DejaVu Sans, sans-serif" font-size="40" fill="#443A44">Sign the <tspan fill="#DA7238" font-weight="bold">entity docs</tspan> first</text>
+<text x="84" y="851" font-family="DejaVu Sans, sans-serif" font-size="40" fill="#443A44">Bind <tspan fill="#DA7238" font-weight="bold">insurance</tspan> the day you apply</text>
+<text x="84" y="922" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#9A929A">A clean file can close in as fast as 72 hours. Average 7&#8211;10 days.</text>
+<text x="84" y="1020" font-family="DejaVu Sans, sans-serif" font-size="28" fill="#9A929A">slacapital.ai &#183; NMLS #2863552</text>
+</svg>
