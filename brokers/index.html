@@ -314,10 +314,13 @@
       ].join('\n');
       btn.disabled = true;
       btn.textContent = 'Sending…';
+      // The answers also go as FIELDS (company, states, nmls, worksWith): lead-submit posts them straight to the
+      // portal's Broker Portal desk, where the request is approved. `message` is unchanged -- it is what the email shows.
       fetch('/api/lead-submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: name, email: email, phone: ppVal('ppPhone'), message: message, source: 'preferred-partner-request' })
+        body: JSON.stringify({ name: name, email: email, phone: ppVal('ppPhone'), message: message, source: 'preferred-partner-request',
+          company: ppVal('ppCompany'), states: ppVal('ppStates'), nmls: ppVal('ppNmls'), worksWith: ppVal('ppWho') })
       }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
         .then(function (res) {
           if (res.ok && res.j && res.j.ok) {

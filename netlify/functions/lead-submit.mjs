@@ -6,6 +6,15 @@
  * (RESEND_API_KEY, noreply@leads.slacapital.com from address).
  *
  * Body: { name, email, phone?, message?, source? }
+ *   + for source 'preferred-partner-request' (brokers/index.html ppSubmit):
+ *     { company?, states?, nmls?, worksWith? } -- the form's answers as fields
+ *
+ * A Preferred Partner access request is ALSO posted straight to the
+ * portal (POST portal.slacapital.ai/api/partner-request) before the
+ * email goes out, so it is on the Broker Portal desk at once instead of
+ * waiting for the portal to read this email out of a mailbox. The email
+ * is unchanged and still sent: it is the backstop when the portal cannot
+ * be reached. See the "Partner access request" block below.
  *
  * Response 200: { ok: true }
  * Response 400: { error: '...' } for validation failures
@@ -63,6 +72,25 @@ export default async (req) => {
   const tag      = String((body && body.tag)      || '').trim().slice(0, 60);
   const loanType = String((body && body.loanType) || '').trim().slice(0, 60);
 
+  // Preferred Partner access request (brokers/index.html ppSubmit): the
+  // form's answers as FIELDS, for the portal. A page that was opened
+  // before the form sent them as fields only has them as lines inside
+  // `message` ("Company: ...", written by that same form), so a missing
+  // field is read from its line. `message` itself is never changed: the
+  // email below prints it exactly as it always has.
+  const isPartnerRequest = source === 'preferred-partner-request';
+  const fromMessage = (label) => {
+    const line = message.split('\n').find(l => l.indexOf(label + ': ') === 0);
+    const v = line ? line.slice(label.length + 2).trim() : '';
+    return v === '(not given)' ? '' : v;
+  };
+  const partnerField = (key, label, max) =>
+    (String((body && body[key]) || '').trim() || (isPartnerRequest ? fromMessage(label) : '')).slice(0, max);
+  const company   = partnerField('company',   'Company',           160);
+  const states    = partnerField('states',    'State(s)',          200);
+  const nmls      = partnerField('nmls',      'NMLS #',            40);
+  const worksWith = partnerField('worksWith', 'Works with at SLA', 120);
+
   if (!name) return json(400, { error: 'Name required' });
   if (!email || !email.includes('@')) return json(400, { error: 'Valid email required' });
 
@@ -115,10 +143,61 @@ export default async (req) => {
     }
   }
 
+  // ── Partner access request (Preferred Partner form only) ──────────
+  // Files the request on the portal's Broker Portal desk (Contacts >
+  // Broker Portal > Access requests) through its PUBLIC partner-request
+  // endpoint, where a person approves it and the portal sends the
+  // sign-up link. Before this the only road there was the email below,
+  // which the portal read out of a team mailbox every 15 minutes.
+  //
+  // Runs BEFORE the email, same as the referral sync above, and is
+  // non-fatal: whatever happens here the email still goes out, and the
+  // portal still reads it (the backstop). A request that reaches the
+  // portal both ways is ONE request there (it pairs the email with this
+  // POST), so sending both is safe.
+  //
+  // Only the form's seven fields are sent -- never `message`, never the
+  // page's hidden box. The portal creates a request row only: no
+  // partner, no login, no email to the broker.
+  let requestFiled = false;
+  if (isPartnerRequest) {
+    const requestBody = JSON.stringify({ name, email, phone, company, states, nmls, worksWith });
+    // Two attempts (a cold portal function can fail its first request),
+    // 5s each: a visitor is waiting on this, and the email is the backstop.
+    // A 4xx is the portal REFUSING the request (a bad address, its rate
+    // limit): asking again changes nothing, so only a 5xx, a timeout or
+    // a network error is tried again. A second POST that lands after a
+    // first one that did arrive is taken as the same request there.
+    for (let attempt = 1; attempt <= 2 && !requestFiled; attempt++) {
+      const retry = attempt === 1;
+      try {
+        const r = await fetch('https://portal.slacapital.ai/api/partner-request', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: requestBody,
+          signal: AbortSignal.timeout(5000),
+        });
+        requestFiled = r.ok;
+        if (!r.ok) {
+          console.warn(`lead-submit: partner request attempt ${attempt} -> ${r.status}`);
+          if (r.status >= 400 && r.status < 500) break;
+        }
+      } catch (e) {
+        console.warn(`lead-submit: partner request attempt ${attempt} error:`, e && e.message);
+      }
+      if (!requestFiled && retry) await new Promise(res => setTimeout(res, 1000));
+    }
+    if (!requestFiled) console.warn('lead-submit: partner request NOT filed in the portal; the email is the backstop:', { email });
+  }
+  // Already in the portal (a referral prospect, or a partner request on
+  // the desk): a failed notification email is not shown to the visitor
+  // as an error.
+  const inPortal = portalSynced || requestFiled;
+
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey) {
     console.warn('lead-submit: RESEND_API_KEY not set — lead not emailed:', { name, email, phone });
-    if (portalSynced) return json(200, { ok: true, portalSynced, emailed: false });
+    if (inPortal) return json(200, { ok: true, portalSynced, requestFiled, emailed: false });
     return json(500, { error: 'Email is not configured. Please email apply@slacapital.com directly.' });
   }
 
@@ -168,15 +247,16 @@ export default async (req) => {
       const t = await resp.text().catch(() => '');
       console.error('lead-submit: Resend', resp.status, t.slice(0, 400));
       // Referral leads already live in the portal pipeline — don't show
-      // the borrower an error over a notification-email failure.
-      if (portalSynced) return json(200, { ok: true, portalSynced, emailed: false });
+      // the borrower an error over a notification-email failure. The same
+      // for a partner request that is already on the portal's desk.
+      if (inPortal) return json(200, { ok: true, portalSynced, requestFiled, emailed: false });
       return json(502, { error: 'Email send failed. Please try again in a moment.' });
     }
   } catch (e) {
     console.error('lead-submit error:', e);
-    if (portalSynced) return json(200, { ok: true, portalSynced, emailed: false });
+    if (inPortal) return json(200, { ok: true, portalSynced, requestFiled, emailed: false });
     return json(500, { error: 'Email send failed: ' + ((e && e.message) || 'unknown') });
   }
 
-  return json(200, { ok: true, portalSynced });
+  return json(200, { ok: true, portalSynced, requestFiled });
 };
