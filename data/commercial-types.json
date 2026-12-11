@@ -1,12 +1,12 @@
 {
-  "note": "Commercial property-type landing pages (/commercial/<slug>/), built by scripts/generate-commercial-pages.mjs. Plain text; the generator escapes everything. Rules (Mike, 2026-11-21): never a rate, LTV or DSCR minimum for commercial (priced case by case), never an investor or capital-partner name. Limits: Commercial Bridge up to $20,000,000; Commercial DSCR up to $3,000,000. Owner-occupied commercial (business-purpose occupancy) is eligible.",
+  "note": "Commercial property-type landing pages (/commercial/<slug>/), built by scripts/generate-commercial-pages.mjs. Plain text; the generator escapes everything. Rules (Mike, 2026-11-21): never a rate, LTV or DSCR minimum for commercial (priced case by case), never an investor or capital-partner name. Limits: Commercial Bridge up to $20,000,000; Commercial DSCR up to $5,000,000. Owner-occupied commercial (business-purpose occupancy) is eligible.",
   "types": [
     {
       "slug": "multifamily",
       "name": "Multifamily",
       "h1": "Multifamily Loans for Apartment Investors",
       "title": "Multifamily Loans — Apartment Bridge & DSCR Financing | SLA Capital",
-      "description": "Apartment building loans: bridge up to $20M to buy or reposition, and DSCR loans up to $3M for stabilized buildings, qualified on rental income.",
+      "description": "Apartment building loans: bridge up to $20M to buy or reposition, and DSCR loans up to $5M for stabilized buildings, qualified on rental income.",
       "lede": "Apartment buildings are the most common commercial property we see, and the one where the business plan matters most. Buying a tired building to renovate and raise rents is a bridge-loan deal. Holding a stabilized building for cash flow is a DSCR deal. SLA Capital finances both.",
       "bridgeUse": "Acquire, renovate and lease up a value-add building, or refinance out of a maturing loan while occupancy recovers.",
       "dscrUse": "Long-term financing for a stabilized building, qualified on its rent roll rather than your personal income.",
@@ -46,7 +46,7 @@
       "name": "Mixed-Use",
       "h1": "Mixed-Use Property Loans",
       "title": "Mixed-Use Property Loans — Retail + Residential Financing | SLA Capital",
-      "description": "Mixed-use loans for buildings with storefronts below and apartments or offices above. Bridge up to $20M, DSCR up to $3M. Investor and owner-occupied.",
+      "description": "Mixed-use loans for buildings with storefronts below and apartments or offices above. Bridge up to $20M, DSCR up to $5M. Investor and owner-occupied.",
       "lede": "Ground-floor retail with apartments or offices above is the classic main-street building, and a hard one for lenders that only do residential or only do commercial. We underwrite the whole building: every lease and every use.",
       "bridgeUse": "Buy a building with empty storefronts or units, renovate it, and lease it up.",
       "dscrUse": "Long-term financing for a stabilized building, qualified on the combined income of its commercial and residential space.",
@@ -77,7 +77,7 @@
         },
         {
           "q": "What loan sizes are available for mixed-use property?",
-          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $3,000,000, each reviewed and priced case by case."
+          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $5,000,000, each reviewed and priced case by case."
         }
       ]
     },
@@ -86,7 +86,7 @@
       "name": "Retail & Strip Center",
       "h1": "Retail and Strip Center Loans",
       "title": "Retail & Strip Center Loans — Shopping Center Financing | SLA Capital",
-      "description": "Retail and strip center loans: bridge up to $20M to buy or re-tenant, DSCR up to $3M for stabilized centers. Purchase, refinance and cash-out.",
+      "description": "Retail and strip center loans: bridge up to $20M to buy or re-tenant, DSCR up to $5M for stabilized centers. Purchase, refinance and cash-out.",
       "lede": "A strip center is only as good as its tenants and its leases. Whether you're buying a center with vacancies to re-tenant or holding a fully leased one for income, we start with the rent roll and price the deal case by case.",
       "bridgeUse": "Acquire a center with vacancies, re-tenant it, and stabilize it before long-term financing.",
       "dscrUse": "Long-term financing for a leased center, qualified on its operating income.",
@@ -126,7 +126,7 @@
       "name": "Office",
       "h1": "Office Building Loans",
       "title": "Office Building Loans — Bridge & DSCR Financing | SLA Capital",
-      "description": "Office building loans for investors and owner-occupiers, including medical office: bridge up to $20M to buy or reposition, DSCR up to $3M.",
+      "description": "Office building loans for investors and owner-occupiers, including medical office: bridge up to $20M to buy or reposition, DSCR up to $5M.",
       "lede": "Office is the property type many lenders have pulled back from, which is exactly why good deals need a lender willing to look. Small and mid-size office, medical office and owner-occupied professional buildings all get a real review here.",
       "bridgeUse": "Buy or reposition an office building: re-tenant it, reconfigure the space, or refinance a maturing loan.",
       "dscrUse": "Long-term financing for a leased office building, qualified on its income.",
@@ -157,7 +157,7 @@
         },
         {
           "q": "What loan sizes are available for office buildings?",
-          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $3,000,000, each reviewed and priced case by case."
+          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $5,000,000, each reviewed and priced case by case."
         }
       ]
     },
@@ -166,7 +166,7 @@
       "name": "Light Industrial",
       "h1": "Light Industrial Property Loans",
       "title": "Light Industrial Loans — Flex & Small-Bay Financing | SLA Capital",
-      "description": "Loans for light industrial, flex and small-bay buildings. Bridge financing up to $20M and DSCR loans up to $3M, for investors and owner-operators.",
+      "description": "Loans for light industrial, flex and small-bay buildings. Bridge financing up to $20M and DSCR loans up to $5M, for investors and owner-operators.",
       "lede": "Flex space, small-bay industrial and light manufacturing buildings house the trades and small businesses every town depends on. They're simple to operate and consistently in demand, and we finance them for investors and for the businesses that work out of them.",
       "bridgeUse": "Acquire, upgrade or re-tenant a light industrial building.",
       "dscrUse": "Long-term financing for a leased or owner-occupied building, qualified on its income.",
@@ -197,7 +197,7 @@
         },
         {
           "q": "What loan sizes are available for light industrial property?",
-          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $3,000,000, each reviewed and priced case by case."
+          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $5,000,000, each reviewed and priced case by case."
         }
       ]
     },
@@ -206,7 +206,7 @@
       "name": "Warehouse",
       "h1": "Warehouse Loans",
       "title": "Warehouse Loans — Distribution & Storage Building Financing | SLA Capital",
-      "description": "Warehouse and distribution building loans: bridge up to $20M to buy or reposition, DSCR up to $3M for leased warehouses. Investor and owner-occupied.",
+      "description": "Warehouse and distribution building loans: bridge up to $20M to buy or reposition, DSCR up to $5M for leased warehouses. Investor and owner-occupied.",
       "lede": "Warehouses earn their keep through simple leases and steady demand from distribution, e-commerce and storage users. We finance single- and multi-tenant warehouses for investors, and for businesses buying the space they ship out of.",
       "bridgeUse": "Acquire a vacant or under-leased warehouse, make improvements, and lease it up.",
       "dscrUse": "Long-term financing for a leased warehouse, qualified on its income.",
@@ -237,7 +237,7 @@
         },
         {
           "q": "What loan sizes are available for warehouses?",
-          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $3,000,000, each reviewed and priced case by case."
+          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $5,000,000, each reviewed and priced case by case."
         }
       ]
     },
@@ -246,7 +246,7 @@
       "name": "Self-Storage",
       "h1": "Self-Storage Loans",
       "title": "Self-Storage Loans — Facility Acquisition & Refinance | SLA Capital",
-      "description": "Self-storage loans: bridge up to $20M for acquisitions, expansions and lease-up, and DSCR up to $3M for stabilized facilities.",
+      "description": "Self-storage loans: bridge up to $20M for acquisitions, expansions and lease-up, and DSCR up to $5M for stabilized facilities.",
       "lede": "Self-storage runs on occupancy and rate management, not long leases. A facility in lease-up or under poor management is a bridge deal; a stabilized facility with steady occupancy is a DSCR deal. We finance both.",
       "bridgeUse": "Acquire a facility in lease-up, add units or climate control, or take over an under-managed property.",
       "dscrUse": "Long-term financing for a stabilized facility, qualified on its operating income.",
@@ -286,7 +286,7 @@
       "name": "Mobile Home Park",
       "h1": "Mobile Home Park Loans",
       "title": "Mobile Home Park Loans — Manufactured Housing Community Financing | SLA Capital",
-      "description": "Mobile home park and manufactured housing community loans: bridge up to $20M and DSCR up to $3M. Purchase, refinance and cash-out for park investors.",
+      "description": "Mobile home park and manufactured housing community loans: bridge up to $20M and DSCR up to $5M. Purchase, refinance and cash-out for park investors.",
       "lede": "Manufactured housing communities produce durable, affordable-housing income, and they're often bought from long-time owners who left value on the table. We finance parks for investors buying, improving and holding them.",
       "bridgeUse": "Acquire a park, fill vacant lots, bring lot rents to market, or fix infrastructure.",
       "dscrUse": "Long-term financing for a stabilized park, qualified on its lot rent income.",
@@ -317,7 +317,7 @@
         },
         {
           "q": "What loan sizes are available for mobile home parks?",
-          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $3,000,000, each reviewed and priced case by case."
+          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $5,000,000, each reviewed and priced case by case."
         }
       ]
     },
@@ -326,7 +326,7 @@
       "name": "Commercial Condo",
       "h1": "Commercial Condo Loans",
       "title": "Commercial Condo Loans — Office, Retail & Industrial Units | SLA Capital",
-      "description": "Loans for commercial condominium units: office, retail, medical and industrial condos. Bridge up to $20M, DSCR up to $3M, for investors and owner-occupiers.",
+      "description": "Loans for commercial condominium units: office, retail, medical and industrial condos. Bridge up to $20M, DSCR up to $5M, for investors and owner-occupiers.",
       "lede": "Buying one office suite or one industrial unit instead of a whole building is often the smartest way for a business to own its space. We finance commercial condo units for owner-occupiers and for investors.",
       "bridgeUse": "Buy a vacant unit to build out and lease, or close quickly on an owner-occupied purchase.",
       "dscrUse": "Long-term financing for a leased or owner-occupied unit.",
@@ -357,7 +357,7 @@
         },
         {
           "q": "What loan sizes are available for commercial condos?",
-          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $3,000,000, each reviewed and priced case by case."
+          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $5,000,000, each reviewed and priced case by case."
         }
       ]
     },
@@ -366,7 +366,7 @@
       "name": "Automotive",
       "h1": "Automotive Property Loans",
       "title": "Automotive Property Loans — Auto Repair & Dealership Financing | SLA Capital",
-      "description": "Loans for automotive properties such as repair shops, service centers and dealerships. Bridge up to $20M, DSCR up to $3M, for investors and owner-operators.",
+      "description": "Loans for automotive properties such as repair shops, service centers and dealerships. Bridge up to $20M, DSCR up to $5M, for investors and owner-operators.",
       "lede": "Auto repair shops, service centers and dealerships are specialized buildings that many lenders avoid. We review them case by case, for owner-operators buying their shop and for investors leasing to automotive tenants.",
       "bridgeUse": "Buy, renovate or reposition an automotive property, or close quickly on an acquisition.",
       "dscrUse": "Long-term financing for a leased or owner-occupied automotive property, qualified on its income.",
@@ -397,7 +397,7 @@
         },
         {
           "q": "What loan sizes are available for automotive property?",
-          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $3,000,000, each reviewed and priced case by case."
+          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $5,000,000, each reviewed and priced case by case."
         }
       ]
     },
@@ -406,7 +406,7 @@
       "name": "Restaurant & Bar",
       "h1": "Restaurant and Bar Property Loans",
       "title": "Restaurant & Bar Property Loans — Commercial Real Estate Financing | SLA Capital",
-      "description": "Commercial real estate loans for restaurant and bar buildings, for owner-operators and investors. Bridge up to $20M, DSCR up to $3M, reviewed case by case.",
+      "description": "Commercial real estate loans for restaurant and bar buildings, for owner-operators and investors. Bridge up to $20M, DSCR up to $5M, reviewed case by case.",
       "lede": "Restaurants and bars are among the hardest buildings to finance because the building and the business are so intertwined. We finance the real estate, for operators who want to own their building and for investors who lease to them.",
       "bridgeUse": "Buy a restaurant building, renovate it, or close quickly on an acquisition.",
       "dscrUse": "Long-term financing for a leased or owner-occupied restaurant building.",
@@ -437,7 +437,7 @@
         },
         {
           "q": "What loan sizes are available for restaurant property?",
-          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $3,000,000, each reviewed and priced case by case."
+          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $5,000,000, each reviewed and priced case by case."
         }
       ]
     },
@@ -446,7 +446,7 @@
       "name": "Day Care",
       "h1": "Day Care and Child Care Center Loans",
       "title": "Day Care Center Loans — Child Care Property Financing | SLA Capital",
-      "description": "Real estate loans for day care and child care centers, for owner-operators and investors. Bridge up to $20M, DSCR up to $3M, reviewed case by case.",
+      "description": "Real estate loans for day care and child care centers, for owner-operators and investors. Bridge up to $20M, DSCR up to $5M, reviewed case by case.",
       "lede": "Child care centers are built around licensing requirements (outdoor play space, ratios and safety features), and established operators often want to own their buildings. We finance day care properties for operators and for investors leasing to them.",
       "bridgeUse": "Buy a center, expand capacity, or renovate to meet licensing requirements.",
       "dscrUse": "Long-term financing for a leased or owner-occupied center.",
@@ -477,7 +477,7 @@
         },
         {
           "q": "What loan sizes are available for day care centers?",
-          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $3,000,000, each reviewed and priced case by case."
+          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $5,000,000, each reviewed and priced case by case."
         }
       ]
     },
@@ -486,7 +486,7 @@
       "name": "Bulk Residential",
       "h1": "Bulk Residential Portfolio Loans",
       "title": "Bulk Residential Loans — Financing Packages of Homes & Units | SLA Capital",
-      "description": "Commercial loans for bulk residential purchases: packages of single-family homes, townhomes or condo units bought together. Bridge up to $20M, DSCR up to $3M.",
+      "description": "Commercial loans for bulk residential purchases: packages of single-family homes, townhomes or condo units bought together. Bridge up to $20M, DSCR up to $5M.",
       "lede": "When a package of homes or a block of units comes up for sale together, one loan beats a dozen. Bulk residential deals, such as a scattered-site single-family portfolio, a builder's remaining townhomes or a block of condos, can be financed as one commercial loan.",
       "bridgeUse": "Buy a package of homes or units, renovate them, and lease up or sell off.",
       "dscrUse": "Long-term financing for a stabilized group of rentals, qualified on their combined rental income.",
@@ -517,7 +517,7 @@
         },
         {
           "q": "What loan sizes are available for bulk residential?",
-          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $3,000,000, each reviewed and priced case by case."
+          "a": "Commercial bridge loans up to $20,000,000 and commercial DSCR loans up to $5,000,000, each reviewed and priced case by case."
         }
       ]
     }

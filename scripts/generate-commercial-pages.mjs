@@ -58,7 +58,7 @@ function page(t) {
     loanType: `Commercial real estate loan for ${lower(t.name)} property`,
     amount: { '@type': 'MonetaryAmount', currency: 'USD', maxValue: 20000000 },
     areaServed: { '@type': 'Country', name: 'United States' },
-    description: `${t.lede} Commercial Bridge Loans up to $20,000,000 and Commercial DSCR Loans up to $3,000,000, reviewed and priced case by case. Purchase, refinance and cash-out; investor and owner-occupied.`,
+    description: `${t.lede} Commercial Bridge Loans up to $20,000,000 and Commercial DSCR Loans up to $5,000,000, reviewed and priced case by case. Purchase, refinance and cash-out; investor and owner-occupied.`,
   };
   const schemaFaq = {
     '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -146,7 +146,7 @@ function page(t) {
         <div class="card prod">
           <div class="chip" style="margin-bottom:16px;align-self:flex-start">Long-term</div>
           <h3 style="margin:0">Commercial DSCR Loan</h3>
-          <div class="limit">Up to $3,000,000</div>
+          <div class="limit">Up to $5,000,000</div>
           <p style="color:var(--muted);margin-top:0">${esc(t.dscrUse)}</p>
           <p style="color:var(--muted);margin-top:0;margin-bottom:24px;font-size:15px">5-year hybrid or 15, 25 and 30-year fixed · full doc, lite doc, bank statement and no-doc options.</p>
           <a href="${PORTAL}?type=dscr" class="btn btn-primary">Apply for a DSCR Loan</a>
