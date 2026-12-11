@@ -47,7 +47,10 @@ const NOTE = '*Before Buy Down · Highest Credit Tier · DSCR 1.20+';
 const SRC_URL = 'https://portal.slacapital.ai/api/public-dscr-floor';
 
 let F;
-try { F = await (await fetch(SRC_URL, { cache: 'no-store' })).json(); }
+// 2026-12-11 (portal Deploy 237.1423): Camelot now starts this sync the moment a sheet goes live, so the answer must be
+// the floor as it is NOW: ?fresh=1 reads the portal's store (not a 60-second copy) and &t= is a new address each
+// run, so no 15-minute cached answer can come back and publish nothing.
+try { F = await (await fetch(SRC_URL + '?fresh=1&t=' + Date.now(), { cache: 'no-store' })).json(); }
 catch (e) { console.error('SYNC ABORT: could not read ' + SRC_URL + ': ' + (e && e.message)); process.exit(2); }
 if (!F || F.source !== 'live') {
   console.error(`SYNC ABORT: portal answered source=${F && F.source} (live sheet not loaded) — not publishing a fallback rate.`);

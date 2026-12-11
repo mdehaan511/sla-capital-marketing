@@ -13,6 +13,11 @@
 #   SYNC ABORT / any failure   nothing is committed and the run FAILS, so GitHub emails the repository owner.
 # Fix & Flip and New Construction rates are never touched (the script only moves the DSCR floor).
 #
+# WHO STARTS IT (portal Deploy 237.1423): GitHub runs a schedule when it has room -- from 11/21 to 12/11/2026 this one
+# came round one to four times a day, not 48 -- so the schedule below is only the second door. Camelot starts this
+# workflow itself (workflow_dispatch): the moment a DIYA DSCR sheet goes live, and every 30 minutes for as long as
+# slacapital.ai does not show the live floor (portal _shared/site-sync.mjs, token SITE_SYNC_GITHUB_TOKEN on the portal).
+#
 # THE BACKSTOP: the portal's own pricing-watch-cron compares slacapital.ai/rates/ with the live floor every 30 minutes
 # and says so in #pricing, by email and on the bell when the website is more than two hours behind a new sheet.
 #
