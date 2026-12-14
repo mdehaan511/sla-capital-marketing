@@ -46,6 +46,21 @@ export function activeAnnouncement(list, sendIso) {
   return (list || []).find(a => a && a.headline && a.from <= sendIso && sendIso <= (a.until || a.from)) || null;
 }
 
+// Optional rate table inside an announcement: { caption, columns: [..], rows: [[..], ..], note }.
+// First column reads as the row label; every cell is plain text (escaped). Rates must match what the
+// pricing engine quotes (see the announcements.json note).
+function rateTable(t) {
+  const cols = t.columns || [];
+  const head = cols.map((c, i) => `<th align="${i ? 'center' : 'left'}" style="padding:9px 10px;font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#FFFFFF;background:#281D28">${esc(c)}</th>`).join('');
+  const body = (t.rows || []).map((r, ri) => '<tr>' + r.map((c, i) => `<td align="${i ? 'center' : 'left'}" style="padding:10px;font-size:15px;${i ? 'font-weight:700;color:#DA7238' : 'font-weight:600;color:#281D28'};background:${ri % 2 ? '#FBF8F6' : '#FFFFFF'};border-top:1px solid #EFE6E0">${esc(c)}</td>`).join('') + '</tr>').join('');
+  return `
+        ${t.caption ? `<div style="font-size:14px;font-weight:700;color:#281D28;margin:8px 0 8px">${esc(t.caption)}</div>` : ''}
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;border-radius:8px;overflow:hidden;border:1px solid #EFE6E0;margin:0 0 6px">
+          <tr>${head}</tr>${body}
+        </table>
+        ${t.note ? `<div style="font-size:12px;line-height:1.5;color:#6b6470;margin:0 0 14px">${esc(t.note)}</div>` : ''}`;
+}
+
 // Email-safe lead block for an announcement. Every string is escaped; only the layout is HTML.
 function announcementBlock(a) {
   const points = (a.points || []).map(p => `
@@ -58,6 +73,7 @@ function announcementBlock(a) {
         <div style="font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#DA7238">${esc(a.eyebrow || 'New at SLA Capital')}</div>
         <div style="font-size:24px;line-height:1.25;font-weight:700;color:#281D28;margin:6px 0 10px">${esc(a.headline)}</div>
         ${a.intro ? `<div style="font-size:15px;line-height:1.6;color:#281D28;margin:0 0 14px">${esc(a.intro)}</div>` : ''}
+        ${a.table ? rateTable(a.table) : ''}
         <table role="presentation" cellpadding="0" cellspacing="0">${points}</table>
         ${a.how ? `<div style="font-size:15px;line-height:1.6;color:#281D28;margin:4px 0 18px">${esc(a.how)}</div>` : ''}
       </td></tr>

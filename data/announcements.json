@@ -1,19 +1,28 @@
 {
-  "note": "Lead announcements for the Tuesday Brevo digest (netlify/functions/digest-prepare.mjs). An entry runs as the email's lead section, and its subject becomes the email subject, when the send date (the Tuesday, YYYY-MM-DD, UTC) falls between from and until, inclusive. Plain text only: everything is HTML-escaped. Never quote a rate or leverage here unless it matches data/rates.json, and never name an investor or capital partner.",
+  "note": "Lead announcements for the Tuesday Brevo digest (netlify/functions/digest-prepare.mjs). An entry runs as the email's lead section, and its subject becomes the email subject, when the send date (the Tuesday, YYYY-MM-DD, UTC) falls between from and until, inclusive. Plain text only: everything is HTML-escaped. Never quote a rate or leverage here unless it matches data/rates.json or is what the portal pricing engine quotes and Mike asked for it (12/14: Premium Rate table by credit score), and never name an investor or capital partner.",
   "announcements": [
     {
       "id": "premium-rate-2026-12",
       "from": "2026-12-15",
       "until": "2026-12-15",
-      "eyebrow": "New at SLA Capital",
-      "headline": "New: Premium Rate pricing on flips, bridge and ground-up loans",
-      "subject": "New: Premium Rate pricing for your next flip or build",
-      "intro": "For a lot of investors the rate is the number that matters most. Now you can choose it. Premium Rate is a new pricing option on our short-term loans: a lower interest rate, in exchange for more paid in points at closing.",
+      "eyebrow": "New at SLA Capital · Premium Rate",
+      "headline": "New fix and flip rates starting from 9.5%",
+      "subject": "New fix and flip rates starting from 9.5%",
+      "intro": "For a lot of investors the rate is the number that matters most. Premium Rate is our new pricing option for them: a lower interest rate on fix and flip, bridge and ground-up loans, in exchange for more paid in points at closing.",
+      "table": {
+        "caption": "Premium Rate starting rates by credit score",
+        "columns": ["Credit score", "Fix & Flip", "Ground-Up", "Points"],
+        "rows": [
+          ["720+", "9.50%", "9.875%", "2.75"],
+          ["700–719", "9.50%", "9.875%", "3.50"],
+          ["680–699", "9.625%", "10.00%", "3.50"]
+        ],
+        "note": "Starting rates for experienced investors on a single-family purchase; Fix & Flip with a light rehab. Your rate depends on experience, leverage, rehab scope and the property. Loans of $125,000 and up. Pricing as of December 14, 2026 and subject to change."
+      },
       "points": [
-        { "strong": "A lower rate.", "text": "Typically a full point or more below our standard pricing." },
         { "strong": "Lower carrying costs.", "text": "Smaller monthly interest payments for as long as you hold the loan." },
-        { "strong": "About one more point at closing.", "text": "The longer you hold the loan, the more Premium Rate saves." },
-        { "strong": "Fix and flip, bridge and ground-up construction.", "text": "Available on most loans of $125,000 and up. DSCR rental loans and transactional funding are priced as usual." },
+        { "strong": "The longer you hold, the more it saves.", "text": "Points are paid once at closing. Interest is paid every month." },
+        { "strong": "Fix and flip, bridge and ground-up construction.", "text": "DSCR rental loans and transactional funding are priced as usual." },
         { "strong": "Same team, same speed.", "text": "In-house decisions and the same fast closings." }
       ],
       "how": "How to see it: price your deal with Ask Arthur. Fix and flip, bridge and ground-up quotes now show Premium Rate pricing by default, and your loan officer can lay it side by side with standard pricing so you can pick.",
