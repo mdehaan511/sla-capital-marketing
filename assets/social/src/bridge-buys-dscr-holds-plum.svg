@@ -1,0 +1,20 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+<!-- Variant A: plum background. Rotate variants across posts: plum / orange / light. -->
+<!-- Social quote card: hard money vs DSCR, two tools for two jobs (blog/hard-money-vs-dscr-loans). Drafted 2026-12-14 for 2026-12-22.
+     Replaces the retired bridge-vs-dscr-orange card. No rates and no seasoning period baked in. New filename. -->
+<rect width="1080" height="1080" fill="#281D28"/>
+<rect x="84" y="84" width="10" height="120" fill="#DA7238"/>
+<rect x="104" y="84" width="10" height="120" fill="#DA7238"/>
+<text x="140" y="150" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="bold" fill="#FFFFFF">SLA <tspan fill="#DA7238">Capital</tspan></text>
+<text x="140" y="192" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#B8AFB8">Private lending for real estate investors</text>
+<text x="84" y="330" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="bold" letter-spacing="4" fill="#FFBC7D">Hard money vs DSCR</text>
+<text x="84" y="425" font-family="DejaVu Serif, Georgia, serif" font-size="72" font-weight="bold" fill="#FFFFFF">Hard money buys</text>
+<text x="84" y="510" font-family="DejaVu Serif, Georgia, serif" font-size="72" font-weight="bold" fill="#FFFFFF">the project.</text>
+<text x="84" y="595" font-family="DejaVu Serif, Georgia, serif" font-size="72" font-weight="bold" fill="#FFFFFF">DSCR holds</text>
+<text x="84" y="680" font-family="DejaVu Serif, Georgia, serif" font-size="72" font-weight="bold" fill="#FFFFFF">the property.</text>
+<text x="84" y="762" font-family="DejaVu Sans, sans-serif" font-size="36" fill="#D9D2D9"><tspan fill="#FFBC7D" font-weight="bold">Bridge</tspan> &#183; short term, sized off cost and ARV</text>
+<text x="84" y="816" font-family="DejaVu Sans, sans-serif" font-size="36" fill="#D9D2D9"><tspan fill="#FFBC7D" font-weight="bold">DSCR</tspan> &#183; 30-year term, sized off the rent</text>
+<text x="84" y="870" font-family="DejaVu Sans, sans-serif" font-size="36" fill="#D9D2D9"><tspan fill="#FFBC7D" font-weight="bold">Together</tspan> &#183; buy, fix, rent, refinance</text>
+<text x="84" y="932" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#8F858F">Different tools for different jobs. The best operators use both.</text>
+<text x="84" y="1020" font-family="DejaVu Sans, sans-serif" font-size="28" fill="#8F858F">slacapital.ai &#183; NMLS #2863552</text>
+</svg>
