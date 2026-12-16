@@ -156,7 +156,10 @@ https://slacapital.ai/rental/florida/). Full list in the
   for wholesalers, agents, property managers, educators, contractors, CPAs and creators
   who refer real estate investors. SLA Capital is the lender and handles everything after
   the investor applies; Knights never quote rates or take applications. Knights earn a
-  revenue share (a referral fee) on the first loan each referred investor closes, paid
+  revenue share (a referral fee) on the first loan each referred investor closes: 0.10% of
+  the funded loan amount at Level 1, 0.15% at Level 2 (2 funded loans or $500,000 funded in
+  a calendar quarter), 0.20% at Level 3 (5 loans or $1,500,000) and 0.25% at Level 4 (10
+  loans or $3,000,000), paid
   monthly through Bill.com, plus a co-branded page, short link, QR code and ready-made
   marketing materials. Free to join; apply at portal.slacapital.ai/knights-join.
 
