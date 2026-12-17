@@ -60,6 +60,20 @@
   status = 302
   force  = true
 
+# Mike 12/17/2026: slacapital.ai/dropflip -> the portal's Dropflip page (the one door for Dropflip loans).
+# Query strings pass through. 302 like /apply, so the portal address can move without cached redirects.
+[[redirects]]
+  from   = "/dropflip"
+  to     = "https://portal.slacapital.ai/dropflip"
+  status = 302
+  force  = true
+
+[[redirects]]
+  from   = "/dropflip/*"
+  to     = "https://portal.slacapital.ai/dropflip"
+  status = 302
+  force  = true
+
 # Alias /loans/dscr/ → /rental/ for future URL cleanup, but keep
 # /rental/ as canonical to preserve the current site's rankings.
 [[redirects]]
