@@ -135,6 +135,22 @@ Contact: apply@slacapital.com · (509) 846-7349
   the three numbers that size every investor loan, one worked deal, and why the lowest cap wins.
 - [Investment Property Insurance Requirements](https://slacapital.ai/blog/investment-property-insurance-requirements/):
   landlord coverage, LLC named insured, flood zones, builder's risk — the closing checklist.
+- [How to Finance a 1031 Exchange Replacement Property](https://slacapital.ai/blog/1031-exchange-financing/):
+  1031 exchange financing: 45/180-day deadlines, replacing debt to avoid boot, same-taxpayer vesting, and using DSCR or bridge loans for the replacement.
+- [Cap Rate vs. Cash-on-Cash Return: Which Number Should Decide Your Deal?](https://slacapital.ai/blog/cap-rate-vs-cash-on-cash-return/):
+  cap rate vs cash-on-cash return: formulas, one worked rental example, the loan constant and when leverage helps or hurts returns.
+- [DSCR Loan Closing Costs: What to Expect at the Closing Table](https://slacapital.ai/blog/dscr-loan-closing-costs/):
+  DSCR loan closing costs line by line: lender fees vs third-party costs vs prepaids and escrows, typical ranges, and how to compare quotes.
+- [Can You Get a DSCR Loan on a Vacant Property?](https://slacapital.ai/blog/dscr-loan-vacant-property/):
+  DSCR loans on vacant properties: qualified on the appraiser's market rent (Form 1007), no lease required; haircuts on empty units and refinance notes.
+- [Ground-Up Construction Loan Requirements for Real Estate Investors](https://slacapital.ai/blog/ground-up-construction-loan-requirements/):
+  ground-up construction loan requirements: credit, build experience, plans and budget, licensed GC, cash to close, draws and exit; SLA terms.
+- [How to Write a Rehab Scope of Work Your Lender Will Approve](https://slacapital.ai/blog/how-to-write-a-rehab-scope-of-work/):
+  how to write a rehab scope of work for a fix-and-flip lender: line items, sample layout, contingency, draw phases, light vs heavy rehab.
+- [Interest-Only DSCR Loans: When They Make Sense and When They Don't](https://slacapital.ai/blog/interest-only-dscr-loans/):
+  interest-only DSCR loans: 5/6, 7/6 and 10/6 ARM I/O periods, how DSCR is figured on the I/O payment, 75% LTV cap, and the payment reset.
+- [Investment Property Loans Without Tax Returns: How DSCR Qualifies You](https://slacapital.ai/blog/investment-property-loans-without-tax-returns/):
+  DSCR loans qualify off property rent, not tax returns or DTI; what is still checked (credit, reserves, appraisal, entity) and who it fits.
 
 ## State Coverage
 

@@ -203,6 +203,62 @@
       "description": "The construction loan that funds land + build, the DSCR refinance that converts it to a 30-year hold, and the build-vs-buy math.",
       "category": "New Construction",
       "datePublished": "2026-09-21"
+    },
+    {
+      "slug": "investment-property-loans-without-tax-returns",
+      "title": "Investment Property Loans Without Tax Returns: How DSCR Qualifies You",
+      "description": "No tax returns, no W-2s, no DTI. How a DSCR loan qualifies the rental off its own rent, and what the lender checks instead.",
+      "category": "DSCR",
+      "datePublished": "2026-12-21"
+    },
+    {
+      "slug": "interest-only-dscr-loans",
+      "title": "Interest-Only DSCR Loans: When They Make Sense and When They Don't",
+      "description": "Lower payment, more cash flow, and a reset you have to plan for. How interest-only DSCR loans qualify and who they fit.",
+      "category": "DSCR",
+      "datePublished": "2026-12-21"
+    },
+    {
+      "slug": "ground-up-construction-loan-requirements",
+      "title": "Ground-Up Construction Loan Requirements for Real Estate Investors",
+      "description": "Credit, experience, plans and budget, the GC, cash to close and the exit. The checklist lenders run before funding a build.",
+      "category": "New Construction",
+      "datePublished": "2026-12-21"
+    },
+    {
+      "slug": "cap-rate-vs-cash-on-cash-return",
+      "title": "Cap Rate vs. Cash-on-Cash Return: Which Number Should Decide Your Deal?",
+      "description": "One number measures the property, the other measures your money after the loan. Both formulas and one worked rental, start to finish.",
+      "category": "Strategy",
+      "datePublished": "2026-12-21"
+    },
+    {
+      "slug": "dscr-loan-closing-costs",
+      "title": "DSCR Loan Closing Costs: What to Expect at the Closing Table",
+      "description": "Origination, appraisal, title, escrows and prepaids. Every line on a DSCR closing statement, and which ones actually differ by lender.",
+      "category": "DSCR",
+      "datePublished": "2026-12-28"
+    },
+    {
+      "slug": "dscr-loan-vacant-property",
+      "title": "Can You Get a DSCR Loan on a Vacant Property?",
+      "description": "No tenant and no lease, and it still qualifies. How the appraiser's market rent carries a vacant rental through DSCR underwriting.",
+      "category": "DSCR",
+      "datePublished": "2026-12-28"
+    },
+    {
+      "slug": "1031-exchange-financing",
+      "title": "How to Finance a 1031 Exchange Replacement Property",
+      "description": "Two deadlines, the same taxpayer, and debt to replace. How to line up financing so a 1031 exchange closes on time.",
+      "category": "Strategy",
+      "datePublished": "2026-12-28"
+    },
+    {
+      "slug": "how-to-write-a-rehab-scope-of-work",
+      "title": "How to Write a Rehab Scope of Work Your Lender Will Approve",
+      "description": "Line items, quantities, contingency and draw phases. The scope of work that gets a flip approved and keeps draws moving.",
+      "category": "Fix & Flip",
+      "datePublished": "2026-12-28"
     }
   ]
 }

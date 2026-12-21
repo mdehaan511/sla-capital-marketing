@@ -39,13 +39,16 @@ console.log('campaign', c.id, '| status', c.status, '| scheduledAt', c.scheduled
 const now = new Date(sendAt.getTime() - 864e5);
 const [{ posts }, rates, ann] = await Promise.all(['posts', 'rates', 'announcements'].map(f => fetch(`${SITE}/data/${f}.json?x=${Date.now()}`).then(r => r.json())));
 const weekAgo = new Date(now.getTime() - 7 * 864e5);
-const newPosts = posts.filter(p => new Date(p.datePublished + 'T00:00:00Z') > weekAgo);
+const newPosts = posts.filter(p => { const d = new Date(p.datePublished + 'T00:00:00Z'); return d > weekAgo && d <= now; });
 const featured = posts[Math.floor(now.getTime() / (7 * 864e5)) % posts.length];
 const announcement = activeAnnouncement(ann.announcements || [], tuesdayIso);
-if (!announcement) { console.error('no live announcement covers', tuesdayIso, '(pushed yet?)'); process.exit(1); }
-const subject = announcement.subject || announcement.headline;
+// No announcement that week: same subject rule as digest-prepare.
+const lead = newPosts[0] || featured;
+const subject = announcement ? (announcement.subject || announcement.headline)
+  : newPosts.length > 1 ? `New investor guides: ${lead.title} + ${newPosts.length - 1} more`
+  : newPosts.length ? `New investor guide: ${lead.title}` : `${lead.title} — plus current rates`;
 const htmlContent = buildDigestHtml({ newPosts, featured, rates, tuesday: sendAt, announcement });
-console.log('new subject:', subject, '| announcement', announcement.id, '| featured:', featured.title, '| new posts:', newPosts.length);
+console.log('new subject:', subject, '| announcement', announcement ? announcement.id : 'none', '| featured:', featured.title, '| new posts:', newPosts.length);
 
 if (!apply) { console.log('read-only (pass --apply to update)'); process.exit(0); }
 if (c.status === 'in_process' || c.status === 'sent') { console.error('campaign already', c.status, '- cannot change'); process.exit(1); }

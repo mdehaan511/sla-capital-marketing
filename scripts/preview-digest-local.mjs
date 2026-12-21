@@ -15,9 +15,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8'));
 
 const out = process.argv[2] || path.join(ROOT, 'digest-preview.html');
-const now = new Date();
+let now = new Date();
 let tuesday;
-if (process.argv[3]) tuesday = new Date(process.argv[3] + 'T16:00:00Z');
+if (process.argv[3]) { tuesday = new Date(process.argv[3] + 'T16:00:00Z'); now = new Date(tuesday.getTime() - 86400000); } // as of that Monday's 16:00 UTC run
 else {
   tuesday = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), 16));
   while (tuesday.getUTCDay() !== 2 || tuesday <= now) tuesday = new Date(tuesday.getTime() + 86400000);
@@ -27,7 +27,7 @@ const iso = tuesday.toISOString().slice(0, 10);
 const postsRaw = read('posts.json');
 const posts = Array.isArray(postsRaw) ? postsRaw : postsRaw.posts;
 const weekAgo = new Date(now.getTime() - 7 * 86400000);
-const newPosts = posts.filter(p => new Date(p.datePublished + 'T00:00:00Z') > weekAgo);
+const newPosts = posts.filter(p => { const d = new Date(p.datePublished + 'T00:00:00Z'); return d > weekAgo && d <= now; });
 const featured = posts[0];
 const rates = read('rates.json');
 const announcement = activeAnnouncement(read('announcements.json').announcements, iso);

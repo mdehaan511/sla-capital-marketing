@@ -61,6 +61,14 @@ const BLOG_POSTS = [
   'dscr-loans-for-2-4-unit-properties',
   'ltv-ltc-arv-explained',
   'investment-property-insurance-requirements',
+  '1031-exchange-financing',
+  'cap-rate-vs-cash-on-cash-return',
+  'dscr-loan-closing-costs',
+  'dscr-loan-vacant-property',
+  'ground-up-construction-loan-requirements',
+  'how-to-write-a-rehab-scope-of-work',
+  'interest-only-dscr-loans',
+  'investment-property-loans-without-tax-returns',
 ];
 
 const today = new Date().toISOString().slice(0, 10);

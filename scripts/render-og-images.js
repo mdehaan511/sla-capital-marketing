@@ -42,6 +42,14 @@ const PAGES = [
   { slug: 'knights-referral', eyebrow: '&#9876; Knights of the Realm · Referral program', l1: 'Refer investors.', l2: 'Get paid when they close.' },
   { slug: 'commercial', eyebrow: 'Now offering · Commercial loans', l1: 'Commercial loans,', l2: 'up to $20M.' },
   { slug: 'brokers', eyebrow: 'Preferred Partners · For mortgage brokers', l1: 'Price it yourself.', l2: 'Close it with us.' },
+  { slug: '1031-exchange-financing', eyebrow: 'Investor guide · Strategy', l1: '1031 exchange?', l2: 'Finance it on time.' },
+  { slug: 'cap-rate-vs-cash-on-cash-return', eyebrow: 'Investor guide · Strategy', l1: 'Cap rate vs.', l2: 'cash-on-cash.' },
+  { slug: 'dscr-loan-closing-costs', eyebrow: 'Investor guide · DSCR', l1: 'DSCR closing costs,', l2: 'line by line.' },
+  { slug: 'dscr-loan-vacant-property', eyebrow: 'Investor guide · DSCR', l1: 'Vacant rental?', l2: 'Still qualifies.' },
+  { slug: 'ground-up-construction-loan-requirements', eyebrow: 'Investor guide · New Construction', l1: 'Build-ready:', l2: 'the lender checklist.' },
+  { slug: 'how-to-write-a-rehab-scope-of-work', eyebrow: 'Investor guide · Fix &amp; Flip', l1: 'A scope of work', l2: 'that gets funded.' },
+  { slug: 'interest-only-dscr-loans', eyebrow: 'Investor guide · DSCR', l1: 'Interest-only:', l2: 'cash flow now.' },
+  { slug: 'investment-property-loans-without-tax-returns', eyebrow: 'Investor guide · DSCR', l1: 'No tax returns.', l2: 'Rent qualifies.' },
 ];
 
 // Commercial property-type pages (/commercial/<slug>/) -- one card each, from data/commercial-types.json.

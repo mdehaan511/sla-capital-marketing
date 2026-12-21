@@ -180,7 +180,7 @@ export async function prepareDigest({ apiKey, listId, notifyEmail, dryRun = fals
   } catch (e) { console.log('[digest] announcements.json unreadable (non-fatal):', e.message); }
 
   const weekAgo = new Date(now.getTime() - 7 * 864e5);
-  const newPosts = posts.filter(p => new Date(p.datePublished + 'T00:00:00Z') > weekAgo);
+  const newPosts = posts.filter(p => { const d = new Date(p.datePublished + 'T00:00:00Z'); return d > weekAgo && d <= now; });
 
   // Featured rotation: cycle through the catalog by week number so repeat
   // sends don't repeat content back-to-back.
@@ -203,7 +203,9 @@ export async function prepareDigest({ apiKey, listId, notifyEmail, dryRun = fals
   const lead = newPosts[0] || featured;
   const subject = announcement
     ? (announcement.subject || announcement.headline)
-    : newPosts.length
+    : newPosts.length > 1
+      ? `New investor guides: ${lead.title} + ${newPosts.length - 1} more`
+      : newPosts.length
       ? `New investor guide: ${lead.title}`
       : `${lead.title} — plus current rates`;
 
