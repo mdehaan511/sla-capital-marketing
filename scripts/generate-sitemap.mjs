@@ -110,7 +110,7 @@ urls.push({ loc: '/rates/',           priority: '0.8', changefreq: 'weekly',  la
 urls.push({ loc: '/apply/',           priority: '0.6', changefreq: 'monthly', lastmod: today });
 urls.push({ loc: '/brokers/',         priority: '0.8', changefreq: 'monthly', lastmod: today });
 urls.push({ loc: '/knights/',         priority: '0.8', changefreq: 'monthly', lastmod: today });
-urls.push({ loc: '/current-jobs/',    priority: '0.4', changefreq: 'monthly', lastmod: today });
+urls.push({ loc: '/jobs/',    priority: '0.4', changefreq: 'monthly', lastmod: today });
 urls.push({ loc: '/privacy-policy/',  priority: '0.3', changefreq: 'yearly',  lastmod: today });
 
 // Build XML

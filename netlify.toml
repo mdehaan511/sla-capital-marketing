@@ -60,6 +60,20 @@
   status = 302
   force  = true
 
+# Mike 12/28/2026: the jobs page lives at /jobs. The old /current-jobs address (in LinkedIn posts, emails and
+# Google's index) moves there for good, so 301 rather than the 302 the portal hand-offs use.
+[[redirects]]
+  from   = "/current-jobs"
+  to     = "/jobs/"
+  status = 301
+  force  = true
+
+[[redirects]]
+  from   = "/current-jobs/*"
+  to     = "/jobs/"
+  status = 301
+  force  = true
+
 # Mike 12/17/2026: slacapital.ai/dropflip -> the portal's Dropflip page (the one door for Dropflip loans).
 # Query strings pass through. 302 like /apply, so the portal address can move without cached redirects.
 [[redirects]]

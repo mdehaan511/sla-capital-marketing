@@ -20,7 +20,7 @@ Public marketing site for SLA Capital / Sir Lends A Lot LLC. Companion to the lo
 ├── loans/                    # per-market landing pages (planned)
 │   └── dscr/texas/index.html # example: /loans/dscr/texas/
 ├── legal/privacy-policy/index.html
-├── careers/index.html        # /current-jobs/ alias
+├── careers/index.html        # /jobs/ alias
 ├── assets/
 │   ├── brand.css             # design tokens + primitives (single source of truth)
 │   ├── logo.svg
