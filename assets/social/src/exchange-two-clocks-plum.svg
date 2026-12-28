@@ -1,0 +1,19 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+<!-- Variant A: plum background. Rotate variants across posts: plum / orange / light. -->
+<!-- Social quote card: financing a 1031 exchange replacement property, the two deadlines and replacing the debt (blog/1031-exchange-financing). Drafted 2026-12-28 for 2027-01-05.
+     No rates and no seasoning period baked in. New filename. -->
+<rect width="1080" height="1080" fill="#281D28"/>
+<rect x="84" y="84" width="10" height="120" fill="#DA7238"/>
+<rect x="104" y="84" width="10" height="120" fill="#DA7238"/>
+<text x="140" y="150" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="bold" fill="#FFFFFF">SLA <tspan fill="#DA7238">Capital</tspan></text>
+<text x="140" y="192" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#B8AFB8">Private lending for real estate investors</text>
+<text x="84" y="340" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="bold" letter-spacing="4" fill="#FFBC7D">1031 exchange financing</text>
+<text x="84" y="445" font-family="DejaVu Serif, Georgia, serif" font-size="84" font-weight="bold" fill="#FFFFFF">Two deadlines.</text>
+<text x="84" y="545" font-family="DejaVu Serif, Georgia, serif" font-size="84" font-weight="bold" fill="#FFFFFF">One loan that</text>
+<text x="84" y="645" font-family="DejaVu Serif, Georgia, serif" font-size="84" font-weight="bold" fill="#FFFFFF">closes on time.</text>
+<text x="84" y="740" font-family="DejaVu Sans, sans-serif" font-size="36" fill="#D9D2D9"><tspan fill="#FFBC7D" font-weight="bold">Day 45</tspan> &#183; identify the replacement</text>
+<text x="84" y="796" font-family="DejaVu Sans, sans-serif" font-size="36" fill="#D9D2D9"><tspan fill="#FFBC7D" font-weight="bold">Day 180</tspan> &#183; close on it</text>
+<text x="84" y="852" font-family="DejaVu Sans, sans-serif" font-size="36" fill="#D9D2D9"><tspan fill="#FFBC7D" font-weight="bold">The debt</tspan> &#183; replace it, or add cash</text>
+<text x="84" y="926" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#8F858F">Not tax advice. Plan it with your CPA and intermediary.</text>
+<text x="84" y="1020" font-family="DejaVu Sans, sans-serif" font-size="28" fill="#8F858F">slacapital.ai &#183; NMLS #2863552</text>
+</svg>

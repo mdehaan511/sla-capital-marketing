@@ -1,0 +1,20 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+<!-- Variant B: orange background. Rotate variants across posts: plum / orange / light. -->
+<!-- Social quote card: the rehab scope of work does three jobs, loan size, ARV and draws (blog/how-to-write-a-rehab-scope-of-work). Drafted 2026-12-28 for 2027-01-07.
+     No rates, no leverage figures and no seasoning claim baked in. New filename. -->
+<rect width="1080" height="1080" fill="#DA7238"/>
+<rect x="84" y="84" width="10" height="120" fill="#281D28"/>
+<rect x="104" y="84" width="10" height="120" fill="#281D28"/>
+<text x="140" y="150" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="bold" fill="#281D28">SLA <tspan fill="#FFFFFF">Capital</tspan></text>
+<text x="140" y="192" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#4A2A15">Private lending for real estate investors</text>
+<text x="84" y="340" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="bold" letter-spacing="4" fill="#281D28">Fix &amp; Flip &#183; scope of work</text>
+<text x="84" y="445" font-family="DejaVu Serif, Georgia, serif" font-size="84" font-weight="bold" fill="#FFFFFF">One document.</text>
+<text x="84" y="545" font-family="DejaVu Serif, Georgia, serif" font-size="84" font-weight="bold" fill="#281D28">Three jobs.</text>
+<text x="84" y="645" font-family="DejaVu Serif, Georgia, serif" font-size="84" font-weight="bold" fill="#FFFFFF">Faster draws.</text>
+<text x="84" y="730" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="bold" fill="#281D28">What it does</text>
+<text x="84" y="774" font-family="DejaVu Sans, sans-serif" font-size="32" fill="#3D2113">Sizes the loan, backs the ARV, runs the draws</text>
+<text x="84" y="838" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="bold" fill="#281D28">What gets it approved</text>
+<text x="84" y="882" font-family="DejaVu Sans, sans-serif" font-size="32" fill="#3D2113">Line items, quantities, a 10% contingency</text>
+<text x="84" y="946" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#5C3A22">Write it so a stranger could walk the house and check every line.</text>
+<text x="84" y="1020" font-family="DejaVu Sans, sans-serif" font-size="28" fill="#5C3A22">slacapital.ai &#183; NMLS #2863552</text>
+</svg>
