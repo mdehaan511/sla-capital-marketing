@@ -36,7 +36,8 @@ const sum = (rows, k) => rows.reduce((t, r) => t + (r[k] || 0), 0);
 
 const ann = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'announcements.json'), 'utf8')).announcements
   .find(a => Array.isArray(a.variants) && a.from <= tuesday && tuesday <= (a.until || a.from));
-const prefix = `Weekly Digest — ${tuesday} — `;
+// --prefix="..." reads other campaigns (used to test this script against the dry-run drafts).
+const prefix = (process.argv.find(a => a.startsWith("--prefix=")) || "").slice(9) || `Weekly Digest — ${tuesday} — `;
 const list = await brevo('GET', '/emailCampaigns?limit=50&sort=desc');
 const found = (list.campaigns || []).filter(c => String(c.name || '').startsWith(prefix)).sort((a, b) => a.name.localeCompare(b.name));
 if (found.length < 2) { console.error(`found ${found.length} campaign(s) named "${prefix}..." - nothing to compare`); process.exit(1); }
