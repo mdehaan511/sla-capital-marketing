@@ -5,7 +5,7 @@
       "id": "newyear-dscr-split-2027-01",
       "from": "2027-01-05",
       "until": "2027-01-05",
-      "splitNote": "SPLIT TEST (Mike 12/29/2026): two New Year DSCR offers, one per half of the list, to see which draws more clicks. Variant B goes to Brevo list 18 (a random half of list 11 made by scripts/split-list.mjs on 12/29); variant A goes to list 11 minus list 18. Terms from Mike: DSCR only, new applications, apply by January 15, an offer code in each email. Results: node scripts/split-test-report.mjs 2027-01-05. Keep the two versions the same length and shape so only the offer differs. 12/29: version B states the buydown value (0.50 point = 0.09% of rate, from the live rate-buydown table that day); recheck it against the portal if a new DSCR sheet lands before the send.",
+      "splitNote": "SPLIT TEST (Mike 12/29/2026): two New Year DSCR offers, one per half of the list, to see which draws more clicks. Variant B goes to Brevo list 18 (a random half of list 11 made by scripts/split-list.mjs on 12/29); variant A goes to list 11 minus list 18. Terms from Mike: DSCR only, new applications, apply by January 15, an offer code in each email. Results: node scripts/split-test-report.mjs 2027-01-05. Keep the two versions the same length and shape so only the offer differs. 12/29: Mike had the size of the rate drop added to version B, then removed the same day: the test is rate conversation vs fee conversation, so NO specific rate reduction (or monthly savings figure) in version B.",
       "eyebrow": "New Year offer · DSCR rental loans · Apply by January 15",
       "variants": [
         {
@@ -53,11 +53,11 @@
           },
           "headline": "We’ll pay half a point to buy down your DSCR rate",
           "subject": "New Year offer: we’ll pay half a point to buy down your DSCR rate",
-          "intro": "Start the year with a lower rate. Apply for a new DSCR rental loan by January 15, 2027 and SLA Capital will pay a half-point buydown (0.50% of the loan amount) that takes 0.09% off your interest rate.",
+          "intro": "Start the year with a lower rate. Apply for a new DSCR rental loan by January 15, 2027 and SLA Capital will pay a half-point buydown (0.50% of the loan amount) to lower your interest rate.",
           "points": [
             {
-              "strong": "A rate 0.09% lower, paid by us.",
-              "text": "A 7.00% rate becomes 6.91%, for example. We cover the cost: $1,500 of buydown on a $300,000 loan, $2,500 on $500,000."
+              "strong": "A lower rate, paid by us.",
+              "text": "On a $300,000 loan, that is $1,500 of rate buydown at our cost. On $500,000 it is $2,500."
             },
             {
               "strong": "Savings every month.",
@@ -76,7 +76,7 @@
             "label": "Apply for a DSCR loan",
             "url": "https://portal.slacapital.ai/apply.html?utm_source=brevo&utm_medium=email&utm_campaign=newyear-rate&promo=NEWYEAR-RATE"
           },
-          "partners": "DSCR rental loans only. New applications submitted January 5 through January 15, 2027. One offer per loan. Subject to underwriting approval. Business-purpose loans to investors only. The 0.09% rate reduction reflects current pricing and is set when your rate is locked."
+          "partners": "DSCR rental loans only. New applications submitted January 5 through January 15, 2027. One offer per loan. Subject to underwriting approval. Business-purpose loans to investors only."
         }
       ]
     },
