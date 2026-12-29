@@ -9,7 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildDigestHtml, activeAnnouncement } from '../netlify/functions/digest-prepare.mjs';
+import { buildDigestHtml, activeAnnouncement, splitSends } from '../netlify/functions/digest-prepare.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8'));
@@ -32,6 +32,16 @@ const featured = posts[0];
 const rates = read('rates.json');
 const announcement = activeAnnouncement(read('announcements.json').announcements, iso);
 
+// A split-test week (announcement.variants) writes one file per version: <out>-A.html, <out>-B.html.
+const split = splitSends(announcement, 11);
+if (split) {
+  for (const v of split) {
+    const f = out.replace(/(\.html?)?$/, '-' + v.key + '.html');
+    fs.writeFileSync(f, buildDigestHtml({ newPosts, featured, rates, tuesday, announcement: v.announcement }));
+    console.log('send date', iso, '| split version', v.key, '| subject:', v.subject, '| to', JSON.stringify(v.recipients), '| ->', f);
+  }
+  process.exit(0);
+}
 fs.writeFileSync(out, buildDigestHtml({ newPosts, featured, rates, tuesday, announcement }));
 console.log('send date', iso, '| announcement:', announcement ? announcement.id : 'none',
   '| subject:', announcement ? (announcement.subject || announcement.headline) : '(default)', '| ->', out);

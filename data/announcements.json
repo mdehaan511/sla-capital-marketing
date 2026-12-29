@@ -2,6 +2,85 @@
   "note": "Lead announcements for the Tuesday Brevo digest (netlify/functions/digest-prepare.mjs). An entry runs as the email's lead section, and its subject becomes the email subject, when the send date (the Tuesday, YYYY-MM-DD, UTC) falls between from and until, inclusive. Plain text only: everything is HTML-escaped. Never quote a rate or leverage here unless it matches data/rates.json or is what the portal pricing engine quotes and Mike asked for it (12/14: Premium Rate table by credit score), and never name an investor or capital partner.",
   "announcements": [
     {
+      "id": "newyear-dscr-split-2027-01",
+      "from": "2027-01-05",
+      "until": "2027-01-05",
+      "splitNote": "SPLIT TEST (Mike 12/29/2026): two New Year DSCR offers, one per half of the list, to see which draws more clicks. Variant B goes to Brevo list 18 (a random half of list 11 made by scripts/split-list.mjs on 12/29); variant A goes to list 11 minus list 18. Terms from Mike: DSCR only, new applications, apply by January 15, an offer code in each email. Results: node scripts/split-test-report.mjs 2027-01-05. Keep the two versions the same length and shape so only the offer differs.",
+      "eyebrow": "New Year offer · DSCR rental loans · Apply by January 15",
+      "variants": [
+        {
+          "key": "A",
+          "code": "NEWYEAR-FEE",
+          "audience": {
+            "excludeListIds": [
+              18
+            ]
+          },
+          "headline": "Half a point off your DSCR origination fee",
+          "subject": "New Year offer: half a point off your DSCR origination fee",
+          "intro": "Start the year with a lower cost to close. Apply for a new DSCR rental loan by January 15, 2027 and we will take half a point (0.50% of the loan amount) off your origination fee.",
+          "points": [
+            {
+              "strong": "Real money at closing.",
+              "text": "On a $300,000 loan, half a point is $1,500 you keep. On $500,000 it is $2,500."
+            },
+            {
+              "strong": "Less cash to close.",
+              "text": "A smaller origination fee means less to bring to the table on a purchase, and more proceeds on a cash-out."
+            },
+            {
+              "strong": "Purchases and refinances.",
+              "text": "Good on a new DSCR rental loan to buy, refinance or cash out, in any of the 42 states we lend in."
+            },
+            {
+              "strong": "Offer code NEWYEAR-FEE.",
+              "text": "Mention it when you apply or when you talk with your loan officer."
+            }
+          ],
+          "button": {
+            "label": "Apply for a DSCR loan",
+            "url": "https://portal.slacapital.ai/apply.html?utm_source=brevo&utm_medium=email&utm_campaign=newyear-fee&promo=NEWYEAR-FEE"
+          },
+          "partners": "DSCR rental loans only. New applications submitted January 5 through January 15, 2027. One offer per loan. Subject to underwriting approval. Business-purpose loans to investors only."
+        },
+        {
+          "key": "B",
+          "code": "NEWYEAR-RATE",
+          "audience": {
+            "listIds": [
+              18
+            ]
+          },
+          "headline": "We’ll pay half a point to buy down your DSCR rate",
+          "subject": "New Year offer: we’ll pay half a point to buy down your DSCR rate",
+          "intro": "Start the year with a lower rate. Apply for a new DSCR rental loan by January 15, 2027 and SLA Capital will pay a half-point buydown (0.50% of the loan amount) to lower your interest rate.",
+          "points": [
+            {
+              "strong": "A lower rate, paid by us.",
+              "text": "On a $300,000 loan, that is $1,500 of rate buydown at our cost. On $500,000 it is $2,500."
+            },
+            {
+              "strong": "Savings every month.",
+              "text": "A lower rate means a lower payment for as long as you keep the loan, and a stronger DSCR on the property."
+            },
+            {
+              "strong": "Purchases and refinances.",
+              "text": "Good on a new DSCR rental loan to buy, refinance or cash out, in any of the 42 states we lend in."
+            },
+            {
+              "strong": "Offer code NEWYEAR-RATE.",
+              "text": "Mention it when you apply or when you talk with your loan officer."
+            }
+          ],
+          "button": {
+            "label": "Apply for a DSCR loan",
+            "url": "https://portal.slacapital.ai/apply.html?utm_source=brevo&utm_medium=email&utm_campaign=newyear-rate&promo=NEWYEAR-RATE"
+          },
+          "partners": "DSCR rental loans only. New applications submitted January 5 through January 15, 2027. One offer per loan. Subject to underwriting approval. Business-purpose loans to investors only."
+        }
+      ]
+    },
+    {
       "id": "premium-rate-2026-12",
       "from": "2026-12-15",
       "until": "2026-12-15",
@@ -11,22 +90,57 @@
       "intro": "For a lot of investors the rate is the number that matters most. Premium Rate is our new pricing option for them: a lower interest rate on fix and flip, bridge and ground-up loans, in exchange for more paid in points at closing.",
       "table": {
         "caption": "Premium Rate starting rates by credit score",
-        "columns": ["Credit score", "Fix & Flip", "Ground-Up", "Points"],
+        "columns": [
+          "Credit score",
+          "Fix & Flip",
+          "Ground-Up",
+          "Points"
+        ],
         "rows": [
-          ["720+", "9.50%", "9.875%", "2.75"],
-          ["700–719", "9.50%", "9.875%", "3.50"],
-          ["680–699", "9.625%", "10.00%", "3.50"]
+          [
+            "720+",
+            "9.50%",
+            "9.875%",
+            "2.75"
+          ],
+          [
+            "700–719",
+            "9.50%",
+            "9.875%",
+            "3.50"
+          ],
+          [
+            "680–699",
+            "9.625%",
+            "10.00%",
+            "3.50"
+          ]
         ],
         "note": "Starting rates for experienced investors on a single-family purchase; Fix & Flip with a light rehab. Your rate depends on experience, leverage, rehab scope and the property. Loans of $125,000 and up. Pricing as of December 14, 2026 and subject to change."
       },
       "points": [
-        { "strong": "Lower carrying costs.", "text": "Smaller monthly interest payments for as long as you hold the loan." },
-        { "strong": "The longer you hold, the more it saves.", "text": "Points are paid once at closing. Interest is paid every month." },
-        { "strong": "Fix and flip, bridge and ground-up construction.", "text": "DSCR rental loans and transactional funding are priced as usual." },
-        { "strong": "Same team, same speed.", "text": "In-house decisions and the same fast closings." }
+        {
+          "strong": "Lower carrying costs.",
+          "text": "Smaller monthly interest payments for as long as you hold the loan."
+        },
+        {
+          "strong": "The longer you hold, the more it saves.",
+          "text": "Points are paid once at closing. Interest is paid every month."
+        },
+        {
+          "strong": "Fix and flip, bridge and ground-up construction.",
+          "text": "DSCR rental loans and transactional funding are priced as usual."
+        },
+        {
+          "strong": "Same team, same speed.",
+          "text": "In-house decisions and the same fast closings."
+        }
       ],
       "how": "How to see it: price your deal with Ask Arthur. Fix and flip, bridge and ground-up quotes now show Premium Rate pricing by default, and your loan officer can lay it side by side with standard pricing so you can pick.",
-      "button": { "label": "Price your loan in 60 seconds", "url": "https://portal.slacapital.ai/ask-arthur?utm_source=brevo&utm_medium=email&utm_campaign=premium-rate" },
+      "button": {
+        "label": "Price your loan in 60 seconds",
+        "url": "https://portal.slacapital.ai/ask-arthur?utm_source=brevo&utm_medium=email&utm_campaign=premium-rate"
+      },
       "partners": "Brokers: Premium Rate is a Pricing choice on the Bridge / Fix and Flip and Ground-Up forms in the Broker Portal."
     },
     {
@@ -38,15 +152,36 @@
       "subject": "Get paid for the investors you already know",
       "intro": "You probably know people who are buying rentals, flipping houses or already own a few properties. When they need financing, introduce them to us under your own brand. The SLA Referral Program pays you a referral fee when their loan closes.",
       "points": [
-        { "strong": "Your brand in front.", "text": "Your own page with your logo and photo, a short link and a QR code. Our lending team handles everything behind it." },
-        { "strong": "A revenue share on loans your referrals close.", "text": "Earned on the first loan each investor you refer closes, and paid monthly." },
-        { "strong": "You make the introduction. We do the lending.", "text": "SLA Capital is the lender and discusses all pricing and terms with the investor directly. Nothing to sell, nothing to underwrite." },
-        { "strong": "Your investors get a credit too.", "text": "$500 off closing costs on a loan of $200,000 or more, and $250 from $100,000 (not on transactional funding)." },
-        { "strong": "Ready-made marketing.", "text": "Posts, texts, emails, a one-page flyer and a table tent, all with your logo, plus a portal that tracks every referral and payout." },
-        { "strong": "Free to join.", "text": "There is no cost to join or to stay in." }
+        {
+          "strong": "Your brand in front.",
+          "text": "Your own page with your logo and photo, a short link and a QR code. Our lending team handles everything behind it."
+        },
+        {
+          "strong": "A revenue share on loans your referrals close.",
+          "text": "Earned on the first loan each investor you refer closes, and paid monthly."
+        },
+        {
+          "strong": "You make the introduction. We do the lending.",
+          "text": "SLA Capital is the lender and discusses all pricing and terms with the investor directly. Nothing to sell, nothing to underwrite."
+        },
+        {
+          "strong": "Your investors get a credit too.",
+          "text": "$500 off closing costs on a loan of $200,000 or more, and $250 from $100,000 (not on transactional funding)."
+        },
+        {
+          "strong": "Ready-made marketing.",
+          "text": "Posts, texts, emails, a one-page flyer and a table tent, all with your logo, plus a portal that tracks every referral and payout."
+        },
+        {
+          "strong": "Free to join.",
+          "text": "There is no cost to join or to stay in."
+        }
       ],
       "how": "How it works: apply in about five minutes. Our team reviews each application, and once you're approved your page, link and marketing kit are ready to share.",
-      "button": { "label": "Apply to the referral program", "url": "https://portal.slacapital.ai/referral-apply" },
+      "button": {
+        "label": "Apply to the referral program",
+        "url": "https://portal.slacapital.ai/referral-apply"
+      },
       "partners": "SLA Capital pays referral partners a referral fee. Referral partners are not lenders or brokers and never quote rates or terms. Most partners do not need a license; some states set their own rules, so check yours. Business-purpose loans to investors only."
     },
     {
@@ -58,13 +193,28 @@
       "subject": "Now offering: commercial real estate loans",
       "intro": "The lender you already use for rentals, flips and ground-up builds now finances commercial property too. Two new products:",
       "points": [
-        { "strong": "Commercial Bridge Loans up to $20,000,000.", "text": "Short-term financing to buy, reposition or refinance a commercial property, reviewed case by case." },
-        { "strong": "Commercial DSCR Loans up to $3,000,000.", "text": "Long-term financing qualified on the property's income, with 5-year hybrid and 15, 25 and 30-year fixed options." },
-        { "strong": "Purchase, refinance and cash-out.", "text": "For investors and owner-occupied commercial property." },
-        { "strong": "Property types:", "text": "multi-family, mixed-use, retail, office, industrial and warehouse, self-storage, mobile home parks and more." }
+        {
+          "strong": "Commercial Bridge Loans up to $20,000,000.",
+          "text": "Short-term financing to buy, reposition or refinance a commercial property, reviewed case by case."
+        },
+        {
+          "strong": "Commercial DSCR Loans up to $3,000,000.",
+          "text": "Long-term financing qualified on the property's income, with 5-year hybrid and 15, 25 and 30-year fixed options."
+        },
+        {
+          "strong": "Purchase, refinance and cash-out.",
+          "text": "For investors and owner-occupied commercial property."
+        },
+        {
+          "strong": "Property types:",
+          "text": "multi-family, mixed-use, retail, office, industrial and warehouse, self-storage, mobile home parks and more."
+        }
       ],
       "how": "How it works: send us the scenario. It takes about two minutes and there's no credit pull. Our commercial team replies by email, usually within one business day.",
-      "button": { "label": "Send a commercial scenario", "url": "https://portal.slacapital.ai/commercial" },
+      "button": {
+        "label": "Send a commercial scenario",
+        "url": "https://portal.slacapital.ai/commercial"
+      },
       "partners": "Brokers and referral partners: you can send commercial scenarios too. Brokers, from the Broker Portal. Referral partners, from your own page."
     }
   ]
