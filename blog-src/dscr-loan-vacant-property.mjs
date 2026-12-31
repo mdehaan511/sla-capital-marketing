@@ -40,7 +40,7 @@ export default {
         <li><strong>Have the property show well.</strong> Utilities on, clean, systems working. The appraiser rates the condition they see.</li>
         <li><strong>Get real insurance quotes.</strong> Vacant-property coverage can cost more, and the premium is part of the payment the ratio is measured against (<a href="/blog/investment-property-insurance-requirements/">insurance checklist</a>).</li>
       </ul>
-      <p>SLA's DSCR program runs 30-year fixed rates from <a href="/rates/">6.98% before buy down</a>, up to 80% LTV on purchases, in 42 states, with no lease required at closing.</p>
+      <p>SLA's DSCR program runs 30-year fixed rates from <a href="/rates/">7.08% before buy down</a>, up to 80% LTV on purchases, in 42 states, with no lease required at closing.</p>
 `,
   faq: [
     { q: 'Can I get a DSCR loan on a vacant property?', a: 'Yes. DSCR lenders can qualify a vacant rental using the market rent from the appraisal (Fannie Mae Form 1007 or its 2–4 unit equivalent) instead of a lease. SLA Capital does not require an active lease to close.' },

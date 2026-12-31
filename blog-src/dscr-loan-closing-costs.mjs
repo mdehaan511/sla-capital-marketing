@@ -53,7 +53,7 @@ export default {
         <li><strong>Get insurance quotes early.</strong> The premium affects your cash to close and your DSCR.</li>
         <li><strong>Pick the closing date on purpose.</strong> End of month means less prepaid interest.</li>
       </ul>
-      <p>SLA's DSCR loans run 30-year fixed rates from <a href="/rates/">6.98% before buy down</a>, 1 point standard, no application fees, and the rate you're quoted is the rate you close at.</p>
+      <p>SLA's DSCR loans run 30-year fixed rates from <a href="/rates/">7.08% before buy down</a>, 1 point standard, no application fees, and the rate you're quoted is the rate you close at.</p>
 `,
   faq: [
     { q: 'How much are closing costs on a DSCR loan?', a: 'Beyond the down payment, many investors see total closing costs and prepaids land around 2% to 5% of the loan amount. The biggest variables are origination and discount points, state transfer and recording taxes, title insurance, and how much is prepaid into escrow for taxes and insurance.' },
