@@ -620,7 +620,8 @@
     },
     {
       "date": "2026-12-31",
-      "status": "approved",
+      "status": "posted",
+      "post_note": "LinkedIn: urn:li:share:7544432793800421376. Instagram: 18082051862460912. Facebook failed: session invalidated on both connections, reconnect needed.",
       "theme": "How fast a hard money loan can close / sellers price certainty: what has to be true for a 72-hour close, the day 0 to day 3 sequence, the four delays that are usually not the lender, be the clean file",
       "card": "close-certainty-orange.png",
       "variant": "orange",
