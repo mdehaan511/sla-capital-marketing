@@ -634,7 +634,8 @@
     },
     {
       "date": "2027-01-02",
-      "status": "approved",
+      "status": "posted",
+      "post_note": "LinkedIn: urn:li:share:7545126600544038912. Instagram: 18186912055429926. Facebook failed: session invalidated on both connections, reconnect needed.",
       "theme": "Buying rentals in an LLC / new-year entity housekeeping: five PDFs in one folder before the first contract, the unsigned operating agreement is where closings stall, a brand-new LLC is fine, move a personally held rental into the LLC at the refinance",
       "card": "llc-five-docs-light.png",
       "variant": "light",
